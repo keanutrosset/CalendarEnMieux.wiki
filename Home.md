@@ -8,4 +8,4 @@ Ici vous pouvez retrouver mes sprint rétrospectives. Elles contiennent les poin
 
 ## [Rétrospective sprint 3](https://github.com/keanutrosset/CalendarEnMieux/wiki/Rétrospective-Sprint-3)
 
-## [Rétrospective sprint 3](https://github.com/keanutrosset/CalendarEnMieux/wiki/Rétrospective-Sprint-4)
+## [Rétrospective sprint 4](https://github.com/keanutrosset/CalendarEnMieux/wiki/Rétrospective-Sprint-4)
